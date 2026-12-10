@@ -28,9 +28,20 @@ My Goals
 - Improve my programming skills.
 - Create a strong development portfolio.
 
-Projects
+## Projects
 
-Check out my repositories to follow my learning journey.
+### Featured Project
+
+### Number Guessing Game - Python
+
+My implementation of the Day 12 project from Angela Yu's 100 Days of Code.
+
+- Built with Python
+- Includes Easy and Hard difficulty levels
+- Uses functions, loops, and conditional statements
+
+[View Project](https://github.com/homeibaloochi17/python-learning-journey/tree/main/Angela-Yu-100-Days/Day-12)
+
 
 ---
 
